@@ -1,7 +1,13 @@
 {
   "twitter": [],
   "reddit": [],
-  "google_trends": [],
+  "google_trends": [
+    {
+      "keyword": "unique gifts UK",
+      "interest_score": 5,
+      "trend": "stable"
+    }
+  ],
   "tiktok": [
     {
       "hashtag": "#giftideas",
@@ -62,11 +68,11 @@
   ],
   "analysis": {
     "themes": [
-      "How to Add Voice Messages to Your Wedding Invitations: The Hot UK Trend for 2025",
-      "Why Personalized Voice Stickers are the Ultimate Sentiment Gift Trend in 2025",
-      "5 Creative Ways to Use Voice Message Gift Tags for UK Mother's Day and Father's Day",
-      "The Ultimate Guide to Interactive Wedding Guest Books in the UK (2025 Edition)",
-      "Step-by-Step Guide to Creating Personalised Audio Scrapbooks and Memory Boxes"
+      "10 Unique Personalized Gifts in the UK for 2025",
+      "How Voice Message Stickers are Revolutionizing Wedding Favours in the UK",
+      "The Ultimate Guide to Unique Gifts for Milestone Birthdays in 2025",
+      "Why Voice-Recorded Stickers are the Hottest Trend in Personalized Gifts",
+      "5 Creative Ways to Use Voice Message Stickers for Wedding Invitations in the UK"
     ]
   }
 }
