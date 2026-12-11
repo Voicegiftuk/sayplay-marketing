@@ -1,23 +1,7 @@
 {
   "twitter": [],
   "reddit": [],
-  "google_trends": [
-    {
-      "keyword": "personalized gifts",
-      "interest_score": 10,
-      "trend": "stable"
-    },
-    {
-      "keyword": "wedding gift ideas",
-      "interest_score": 11,
-      "trend": "stable"
-    },
-    {
-      "keyword": "unique gifts UK",
-      "interest_score": 11,
-      "trend": "stable"
-    }
-  ],
+  "google_trends": [],
   "tiktok": [
     {
       "hashtag": "#giftideas",
@@ -78,11 +62,11 @@
   ],
   "analysis": {
     "themes": [
-      "10 Unique Wedding Gift Ideas UK Couples Will Love in 2025",
-      "The Rise of Voice Message Stickers: The Ultimate Trend in Personalised Gifts for 2025",
-      "How to Make Your Wedding Gift Ideas Stand Out with Personalised Voice Stickers",
-      "Top 5 Personalised Gifts Trends in the UK for 2025",
-      "Creative and Unique Gifts UK: Why Sound-Enabled Stickers are the Next Big Thing"
+      "How to Personalise Your Wedding with Voice Message Stickers in 2025",
+      "The Rise of Audio Keepsakes: Top Personalised Gift Trends in the UK",
+      "Creative Ways to Use Voice Recording Stickers for Milestone Birthdays in 2025",
+      "Why Interactive Audio Cards are the Next Big Thing for UK Weddings",
+      "The Ultimate Guide to Personalised Memory Books and Scrapbooking in 2025"
     ]
   }
 }
