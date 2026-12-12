@@ -1,7 +1,28 @@
 {
   "twitter": [],
   "reddit": [],
-  "google_trends": [],
+  "google_trends": [
+    {
+      "keyword": "personalized gifts",
+      "interest_score": 8,
+      "trend": "stable"
+    },
+    {
+      "keyword": "voice message gift",
+      "interest_score": 1,
+      "trend": "stable"
+    },
+    {
+      "keyword": "wedding gift ideas",
+      "interest_score": 13,
+      "trend": "stable"
+    },
+    {
+      "keyword": "unique gifts UK",
+      "interest_score": 5,
+      "trend": "stable"
+    }
+  ],
   "tiktok": [
     {
       "hashtag": "#giftideas",
@@ -62,11 +83,11 @@
   ],
   "analysis": {
     "themes": [
-      "How to Personalise Your Wedding with Voice Message Stickers in 2025",
-      "The Rise of Audio Keepsakes: Top Personalised Gift Trends in the UK",
-      "Creative Ways to Use Voice Recording Stickers for Milestone Birthdays in 2025",
-      "Why Interactive Audio Cards are the Next Big Thing for UK Weddings",
-      "The Ultimate Guide to Personalised Memory Books and Scrapbooking in 2025"
+      "10 Unique Wedding Gift Ideas UK Couples Will Love in 2025",
+      "Why Voice Message Gifts Are the Ultimate Trend in Personalized Gifts for 2025",
+      "How to Use Voice Message Stickers to Create the Most Unique Gifts in the UK",
+      "The Ultimate Guide to Personalized Wedding Gift Ideas for the 2025 Wedding Season",
+      "How SayPlay Voice Message Stickers Are Redefining Personalized Gifts in the UK"
     ]
   }
 }
