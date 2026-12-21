@@ -4,17 +4,17 @@
   "google_trends": [
     {
       "keyword": "personalized gifts",
-      "interest_score": 11,
-      "trend": "stable"
-    },
-    {
-      "keyword": "wedding gift ideas",
       "interest_score": 7,
       "trend": "stable"
     },
     {
+      "keyword": "wedding gift ideas",
+      "interest_score": 9,
+      "trend": "stable"
+    },
+    {
       "keyword": "unique gifts UK",
-      "interest_score": 10,
+      "interest_score": 4,
       "trend": "stable"
     }
   ],
@@ -78,11 +78,11 @@
   ],
   "analysis": {
     "themes": [
-      "10 Unique Wedding Gift Ideas in the UK for 2025",
-      "How to Elevate Personalized Gifts with Voice Message Stickers in 2025",
-      "The Ultimate Guide to Unique Gifts in the UK: Why Audio Personalization is Trending",
-      "Creative Wedding Gift Ideas: How to Use Voice Message Stickers for a Personal Touch",
-      "Top Trends in Personalized Gifts UK (2025): The Rise of Voice-Recorded Stickers"
+      "10 Unique Wedding Gift Ideas in the UK for 2025: Why Voice Message Stickers are the Next Big Trend",
+      "How to Create the Ultimate Personalized Gifts with Voice Message Stickers in 2025",
+      "The Ultimate Guide to Unique Gifts in the UK: Say it with a Voice Message Sticker",
+      "Why Voice Message Stickers are the Most Memorable Personalized Wedding Gifts for 2025",
+      "Creative Ways to Use Voice Message Stickers for Personalized Gifts in the UK (2025)"
     ]
   }
 }
